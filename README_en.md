@@ -13,8 +13,8 @@
 - Query any API endpoint's balance: built-in platforms use their dedicated API, unlisted ones are probed through the generic OpenAI Billing / New API interfaces, and unsupported is reported only when both fail
 - Test model availability on OpenAI-compatible endpoints (lists models and actually calls them; supports multiple keys and a specific model)
 - Paste the NewAPI connection info JSON or quote a message holding an endpoint and key, and query/test it directly without splitting anything by hand
-- Customizable platform aliases (used for both command matching and endpoint addresses), freely editable
-- Fully customizable output templates (success/failure/title/separators), Chinese or English output
+- Customizable platform shorthand: one endpoint can carry several abbreviations, used for both command matching and endpoint addresses
+- Fully customizable output templates (report / success / failure), Chinese or English output
 - Admin permission control
 
 ## Commands
@@ -130,7 +130,7 @@ Once "OpenAI admin key (`openai_admin_key`)" is configured (`sk-admin-…`, crea
 
 ## Configuration
 
-All settings live in the AstrBot WebUI plugin config page and take effect immediately.
+All settings live in the AstrBot WebUI plugin config page and take effect immediately. In the WebUI they appear as a single flat list; the sections below only group them by purpose for easier lookup, in the same order as the settings page.
 
 ### Platforms and endpoints
 

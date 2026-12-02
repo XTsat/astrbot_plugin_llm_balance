@@ -5,7 +5,13 @@ desc: 查询各大模型平台余额，支持多令牌批量查询与自定义�
 version: v1.5.1
 author: XTsat
 repo: https://github.com/XTsat/astrbot_plugin_llm_balance
+category: utility
 tags:
-  - 余额查询
+  - 余额
+  - 查询
   - 多平台
-  - 模型测试
+  - 令牌
+  - 模型
+  - 测试
+  - 中转站
+  - OpenAI
